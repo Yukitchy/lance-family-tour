@@ -2,7 +2,7 @@
 # python3 build.py -> index.html  (ユリア式 / eatmap方式の地図。写真クレジットは下部)
 import html
 URL="https://yukitchy.github.io/lance-family-tour/"
-OG="ogp/ogp-a.jpg"   # ← 採用案に差し替える1行（ogp/ogp-a〜e.jpg）
+OG="ogp/ogp-c-day.jpg"   # ← 採用案に差し替える1行（ogp/ogp-a〜e.jpg）
 PAY="https://buy.stripe.com/8x28wQe3N9791zU7tjcjS0s"
 def gm(q): return "https://www.google.com/maps/search/?api=1&query="+q.replace(" ","+")
 PIN='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="#D9342B"/><circle cx="12" cy="10" r="2.8" fill="#fff"/></svg>'
