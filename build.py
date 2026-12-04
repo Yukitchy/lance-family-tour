@@ -26,9 +26,9 @@ F=[
 (10,"Gyoza","Harajuku Gyoza Lou","gyoza-food1204.jpg","11:30 to 22:00","Harajuku Gyoza Lou",([],"https://harajukugyozaro.com/en/","Official shop page (English)","A very short menu: pan-fried or steamed gyoza, with rice and sides.")),
 (11,"Ramen","Kyushu Jangara","jangara-food1204.jpg","10:45 to 22:00","Kyushu Jangara Ramen Harajuku",([],"https://kyushujangara.co.jp/en/menulist/","Official menu (English)","An English menu is also available at the counter. It has a vegan ramen too.")),
 (12,"Burger","Kua'Aina Shibuya","kua-food1204.jpg","11:00 to 21:00","Kua Aina Shibuya Miyamasuzaka",([],"https://www.kua-aina.com/menu","Official menu","Hawaiian burgers, sandwiches and pancakes.")),
-(13,"Hawaiian","Eggs 'n Things","eggs-food1204.jpg","8:00 to 21:00","Eggs n Things Harajuku",(["eggs-%d.jpg"%i for i in range(1,8)],None,None,None)),
-(14,"Soup curry","Rojiura Curry Samurai","samurai-food1204.jpg","11:00 to 15:30","Rojiura Curry Samurai Harajuku",(["samurai-1.jpg","samurai-2.jpg"],None,None,"There is a kids curry for age 12 and under. You pick the soup, the spice level and the rice size.")),
-(15,"Beef cutlet","Gyukatsu Motomura","motomura-food1204.jpg","11:00 to 22:00","Gyukatsu Motomura Shibuya",([],tb("A1303/A130301/13183447"),"Menu on Tabelog (English)","The shop's menu as posted on Tabelog.")),
+(13,"Brunch","Eggs 'n Things","eggs-food1204.jpg","8:00 to 21:00","Eggs n Things Harajuku",(["eggs-%d.jpg"%i for i in range(1,8)],None,None,None)),
+(14,"Curry","Rojiura Curry Samurai","samurai-food1204.jpg","11:00 to 15:30","Rojiura Curry Samurai Harajuku",(["samurai-1.jpg","samurai-2.jpg"],None,None,"There is a kids curry for age 12 and under. You pick the soup, the spice level and the rice size.")),
+(15,"Gyukatsu","Gyukatsu Motomura","motomura-food1204.jpg","11:00 to 22:00","Gyukatsu Motomura Shibuya",([],tb("A1303/A130301/13183447"),"Menu on Tabelog (English)","The shop's menu as posted on Tabelog.")),
 ]
 MP={7:((600,560),640,625),8:((330,810),170,800)}  # lunch pins on the sketch map: tip, card centre x, card top y
 CW,CH=150,116
