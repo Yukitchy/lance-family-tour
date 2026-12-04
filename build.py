@@ -10,15 +10,15 @@ CLOCK='<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><circl
 # n, tag, name, img, hours, text, maps query, sketch tip(x,y), card centre x, card top y
 P=[
 (1,"Meeting point","Harajuku Station","station.jpg",None,"Our starting point. Come out of the <b>East Exit</b>, on the Omotesando side, and look for me by the exit. Please do not use the Takeshita Exit, it is on the other side of the station.","JR Harajuku Station East Exit",(400,372),395,196),
-(2,"Shrine","Meiji Jingu","meiji.jpg","5:40 to 17:20 (March)","A big forest in the middle of the city, with a wide gravel path and tall wooden gates. Quiet and cool, and a good place to walk slowly.","Meiji Jingu",(262,300),140,100),
-(3,"Street","Takeshita Street","takeshita.jpg",None,"A short, busy lane of crepes, sweets, toys and fashion. Everyone walks it at their own speed.","Takeshita Street Harajuku",(540,310),620,80),
+(2,"Shrine","Meiji Jingu","meiji-torii-1204.jpg","5:40 to 17:20 (March)","A big forest in the middle of the city, with a wide gravel path and tall wooden gates. Quiet and cool, and a good place to walk slowly.","Meiji Jingu",(262,300),140,100),
+(3,"Street","Takeshita Street","takeshita-crepes-1204.jpg",None,"A short, busy lane of crepes, sweets, toys and fashion. Everyone walks it at their own speed.","Takeshita Street Harajuku",(540,310),620,80),
 (6,"Cat cafe","Cat Cafe MOCHA Harajuku","mocha03.jpg","10:00 to 21:00","Cats of many kinds, right in front of the station. You pay by time and can play, pet gently and rest. Children can come in from age 3 with an adult.","Cat Cafe MOCHA Harajuku",(482,432),620,390),
-(5,"Shopping","Shibuya PARCO","parco.jpg","11:00 to 21:00 (shops)","A fashion and pop-culture building with a floor of game and character shops.","Shibuya PARCO",(440,690),290,560),
-(4,"Crossing","Shibuya Crossing","hero3.jpg",None,"The famous crossing, with people coming from every side at once. We cross it together, and you can take photos from the side.","Shibuya Scramble Crossing",(520,800),600,830),
+(5,"Shopping","Shibuya PARCO","parco-crowd-1204.jpg","11:00 to 21:00 (shops)","A fashion and pop-culture building with a floor of game and character shops.","Shibuya PARCO",(440,690),290,560),
+(4,"Crossing","Shibuya Crossing","crossing-crowd-1204.jpg",None,"The famous crossing, with people coming from every side at once. We cross it together, and you can take photos from the side.","Shibuya Scramble Crossing",(520,800),600,830),
 ]
 F=[
-(7,"Tonkatsu","Maisen Aoyama","maisen.jpg","11:00 to 22:00","Maisen Aoyama Honten",(600,560),640,625),
-(8,"Sushi","Uobei Shibuya","uobei.jpg","11:00 to 23:00","Uobei Shibuya Dogenzaka",(330,810),170,800),
+(7,"Tonkatsu","Maisen Aoyama","maisen-katsu-1204.jpg","11:00 to 22:00","Maisen Aoyama Honten",(600,560),640,625),
+(8,"Sushi","Uobei Shibuya","uobei-tuna-1204.jpg","11:00 to 23:00","Uobei Shibuya Dogenzaka",(330,810),170,800),
 ]
 CW,CH=150,116
 SHORT={'Cat Cafe MOCHA Harajuku':'Cat Cafe MOCHA','Shibuya Crossing':'Shibuya Crossing','Harajuku Station':'Harajuku Stn'}
@@ -72,7 +72,7 @@ page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 <style>{css}</style></head><body>
 <div class="col"><div class="top"><span>GUEST GUIDE</span><span>HARAJUKU &middot; SHIBUYA</span></div>
 <h1>A day in <em>Harajuku</em> and Shibuya</h1></div>
-<div class="col" style="padding:0"><div class="collage"><img class="c1" src="img/meiji.jpg" alt="Wooden torii gate at Meiji Jingu"><img class="c2" src="img/takeshita.jpg" alt="Takeshita Street entrance"><img class="c3" src="img/hero3.jpg" alt="Shibuya Crossing"></div></div>
+<div class="col" style="padding:0"><div class="collage"><img class="c1" src="img/meiji-torii-1204.jpg" alt="Wooden torii gate at Meiji Jingu"><img class="c2" src="img/takeshita-candy-1204.jpg" alt="Shoppers on Takeshita Street"><img class="c3" src="img/crossing-day-1204.jpg" alt="Shibuya Crossing"></div></div>
 <div class="col"><dl class="kv">
 <div><dt>For</dt><dd>Brandon and Stacey, and the whole family. Six of us, including Lance.</dd></div>
 <div><dt>When</dt><dd>Wednesday 31 March 2027, 9:00 to 15:00 (six hours).</dd></div>
@@ -90,7 +90,7 @@ page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 <div><h3>Not included</h3><ul><li>Train and subway fares</li><li>Food and drinks</li><li>Entrance fees (for example the cat cafe, which charges by the minute for each person)</li></ul></div></div>
 <a class="btn big" href="{PAY}">Pay &yen;60,000 by card <i>&rarr;</i></a>
 <h3 class="cp">Cancellation</h3><ul class="cx"><li><b>7 days or more before:</b> full refund</li><li><b>3 to 6 days before:</b> 50% refund</li><li><b>2 days or less, or no-show:</b> no refund</li></ul></div></section>
-<details class="crd"><summary>Photo credits and sources</summary><p class="cr">Photos from Wikimedia Commons: Asanagi (Meiji Jingu gate, CC0), Syced (Takeshita Street, Shibuya Crossing and Shibuya PARCO, CC0), Tokuzo in Edomura (Harajuku Station, CC BY-SA 4.0), Harani0403 (Maisen, CC BY-SA 3.0), bryan... (Uobei, CC BY-SA 2.0), ElHeineken (Akihabara, CC BY 4.0). The cat cafe photo is from the shop’s own website (catmocha.jp), used to show the shop and its cats. Opening hours: Meiji Jingu and Cat Cafe MOCHA and Maisen from their official sites, Uobei from the official Genki Sushi Group store page, PARCO from the Shibuya PARCO English site. Hours can change, so I check again before the day. The map is a simple sketch, not to scale.</p></details>
+<details class="crd"><summary>Photo credits and sources</summary><p class="cr">Photos from Wikimedia Commons: jessedyck (Meiji Jingu gate, CC0), Joe Mabel (Takeshita Street, CC BY-SA 3.0), Fabio Achilli (Takeshita Street crepes, CC BY 2.0), Jakub Hałun (Shibuya Crossing, CC BY 4.0), Celuici (Shibuya Crossing crowd, CC BY-SA 3.0), Syced (Shibuya PARCO, CC0), Tokuzo in Edomura (Harajuku Station, CC BY-SA 4.0), KoZ (Maisen tonkatsu, CC BY-SA 4.0, taken at the Daimaru Tokyo branch), bryan... (Uobei Shibuya Dogenzaka, CC BY-SA 2.0), ElHeineken (Akihabara, CC BY 4.0). The cat cafe photo is from the shop’s own website (catmocha.jp), used to show the shop and its cats. Opening hours: Meiji Jingu and Cat Cafe MOCHA and Maisen from their official sites, Uobei from the official Genki Sushi Group store page, PARCO from the Shibuya PARCO English site. Hours can change, so I check again before the day. The map is a simple sketch, not to scale.</p></details>
 <script>
 (function(){{var coarse=matchMedia('(pointer:coarse)').matches;
 document.querySelectorAll('.pin').forEach(function(a){{a.addEventListener('click',function(ev){{ev.preventDefault();var c=document.getElementById('p'+a.dataset.n);if(!c)return;c.scrollIntoView({{behavior:'smooth',block:'start'}});c.classList.add('hit');setTimeout(function(){{c.classList.remove('hit')}},1600)}})}});}})();
